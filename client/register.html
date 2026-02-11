@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - GlobalSwift Logistics</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h2>GlobalSwift Logistics</h2>
+    <nav class="nav-links"><a href="/">Home</a><a href="/login.html">Login</a></nav>
+  </header>
+  <main class="container">
+    <h2>Create Account</h2>
+    <form id="registerForm">
+      <input name="name" placeholder="Name" required />
+      <input name="email" type="email" placeholder="Email" required />
+      <input name="password" type="password" placeholder="Password" required />
+      <input name="phone" placeholder="Phone" required />
+      <textarea name="address" placeholder="Address" required></textarea>
+      <button class="btn" type="submit">Register</button>
+      <p id="registerMessage" class="message"></p>
+    </form>
+  </main>
+  <footer class="footer"><p>support@globalswift.com</p></footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
