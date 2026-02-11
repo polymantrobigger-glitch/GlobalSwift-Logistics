@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Shipment - GlobalSwift Logistics</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h2>Track Shipment</h2>
+    <nav class="nav-links"><a href="/">Home</a><a href="/login.html">Login</a></nav>
+  </header>
+  <main class="container">
+    <form id="trackForm">
+      <input id="trackingNumber" placeholder="Enter tracking number" required />
+      <button class="btn" type="submit">Track</button>
+      <div id="trackLoader" class="loader"></div>
+    </form>
+    <div id="trackingResult" class="card" style="margin-top: 1rem;"></div>
+  </main>
+  <footer class="footer"><p>support@globalswift.com</p></footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
